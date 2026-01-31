@@ -1,0 +1,60 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "How are you",
+        "Is anyone there?",
+        "Good day",
+        "Hey",
+        "Greetings"
+      ],
+      "responses": [
+        "Hello!",
+        "Good to see you again!",
+        "Hi there, how can I help?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "I am leaving",
+        "Have a good day",
+        "cya"
+      ],
+      "responses": [
+        "Sad to see you go :(",
+        "Talk to you later!",
+        "Goodbye!"
+      ]
+    },
+    {
+      "tag": "programming",
+      "patterns": [
+        "What is programming?",
+        "What is coding?",
+        "Tell me about programming",
+        "Tell me about coding"
+      ],
+      "responses": [
+        "Programming means writing computer code to automate tasks."
+      ]
+    },
+    {
+      "tag": "stocks",
+      "patterns": [
+        "What are my stocks?",
+        "Which stocks do I own?",
+        "Show my stock portfolio"
+      ],
+      "responses": [
+        "Here are your stocks"
+      ]
+    }
+  ]
+}
